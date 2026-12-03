@@ -1,0 +1,14 @@
+[project]
+name = "my-flet-app"
+version = "1.0.0"
+description = "My Flet App"
+dependencies = [
+    "flet"
+]
+
+[tool.flet]
+org = "com.myapp"
+product = "My Flet App"
+
+[tool.flet.app]
+path = "src/src"
